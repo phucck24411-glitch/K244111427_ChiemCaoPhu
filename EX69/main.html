@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý Nhân viên</title>
+    <link rel="stylesheet" href="css/maincss.css">
+</head>
+<body>
+
+    <label>Chọn Title: </label>
+    <select id="drop_title" onchange="locNhanVien()">
+        <option value="">-- Tất cả --</option>
+    </select>
+    
+    <br><br>
+
+    <table>
+        <thead>
+            <tr class="header-xanh-duong">
+                <th>Mã Employee</th>
+                <th>Tên Employee</th>
+                <th>Phone Employee</th>
+            </tr>
+        </thead>
+        <tbody id="body_nhanvien"></tbody>
+    </table>
+
+    <script src="js/main.js"></script>
+    <script>
+        var bodysinhvien = document.getElementById("body_nhanvien");
+        var dataset_path = "dataset/main.xml"; 
+        load_sinhvien_from_external_xml(dataset_path, bodysinhvien);
+    </script>
+</body>
+</html>

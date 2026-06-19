@@ -1,0 +1,58 @@
+<html>
+<head>
+    <title>Quản lý Sinh viên</title>
+    <link rel="stylesheet" href="css/maincss.css">
+</head>
+<body>     
+
+    <table>
+        <thead>
+            <tr>
+                <td colspan="4" class="table-main-title">Danh sách Sinh Viên</td>
+            </tr>
+            <tr class="table-headers">
+                <th onclick="sapXepCot('mssv')">Mã Sinh Viên ↕</th>
+                <th onclick="sapXepCot('hoTen')">Họ Tên ↕</th>
+                <th onclick="sapXepCot('ngaySinh')">Ngày Sinh ↕</th>
+                <th onclick="sapXepCot('gioiTinh')">Giới Tính ↕</th>
+            </tr>
+        </thead>
+        <tbody id="body_sinhvien">
+            </tbody>
+    </table>
+
+    <br><hr><br>
+
+    <table>
+        <tbody>
+            <tr>
+                <td colspan="2" class="table-detail-title">Chi tiết thông tin Sinh Viên</td>
+            </tr>
+            <tr>
+                <td class="table-detail-label">Mã Sinh Viên</td>
+                <td id="detail_mssv" style="font-weight: bold;">(Bấm vào một dòng ở trên để xem)</td>
+            </tr>
+            <tr>
+                <td class="table-detail-label">Họ tên</td>
+                <td id="detail_hoten"></td>
+            </tr>
+            <tr>
+                <td class="table-detail-label">Ngày Sinh</td>
+                <td id="detail_ngaysinh"></td>
+            </tr>
+            <tr>
+                <td class="table-detail-label">Giới Tính</td>
+                <td id="detail_gioitinh"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="js/main.js"></script>
+    <script>            
+        var bodysinhvien = document.getElementById("body_sinhvien");
+        var dataset_path = "dataset/main.xml"; 
+        
+        load_sinhvien_from_external_xml(dataset_path, bodysinhvien);
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+/* ==========================================================================
+   1. KHUNG VIỀN & PHÔNG CHỮ CHUNG (Áp dụng cho cả 2 bảng)
+   ========================================================================== */
+table, tr, th, td {
+    border: 1px solid #404040; /* Giữ nguyên border 1px solid của bạn */
+    border-collapse: collapse; /* Gộp viền mảnh lại giống hình mẫu */
+}
+
+table {
+    font-family: "Times New Roman", Times, serif; /* Font chữ có chân chuẩn ảnh */
+    font-size: 16px;
+    margin-bottom: 30px;
+    background-color: #ffffff; /* Ảnh mới nền các ô đều màu trắng */
+}
+
+th, td {
+    padding: 6px 12px;
+    color: #000000;
+}
+.table-main-title {
+    background-color: #ffb703 !important; 
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.table-headers th {
+    background-color: #00b4d8; 
+    background-color: #00a86b;
+    color: #ffffff;           
+    font-weight: bold;
+    cursor: pointer;          
+    user-select: none;        
+}
+.table-detail-title {
+    background-color: #ffb703 !important;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.table-detail-label {
+    font-weight: normal;
+    background-color: #ffffff;
+    width: 150px;
+}
+table tbody tr:hover td {
+    background-color: #ffe3a8;
+    cursor: pointer;          
+}
+
+table tbody tr:hover td.table-main-title,
+table tbody tr:hover td.table-detail-title {
+    background-color: #ffb703 !important;
+}

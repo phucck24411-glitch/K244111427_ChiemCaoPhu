@@ -1,0 +1,34 @@
+<html>
+<head>
+    <title>CD Collection</title>
+    <style>
+        @import url(css/maincss.css);
+    </style>
+</head>
+<body>
+
+    <button onclick="handleLoadCD()">Get my CD collection</button>
+    
+    <br><br>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Artist</th>
+                <th>Title</th>
+            </tr>
+        </thead>
+        <tbody id="body_sinhvien">
+            </tbody>
+    </table>
+
+    <script src="js/main.js"></script>
+    <script>
+        var bodysinhvien = document.getElementById("body_sinhvien");
+        var dataset_path = "dataset/cd_catalog.xml"; 
+        function handleLoadCD() {
+            load_sinhvien_from_external_xml(dataset_path, bodysinhvien);
+        }
+    </script>
+</body>
+</html>
